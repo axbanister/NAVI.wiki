@@ -1,5 +1,5 @@
 # Welcome to the NAVI wiki!
-<br><br>
+<br>
 ## About Project NAVI
 Named after Link's faithful companion, Navi, from The Legend of Zelda, **_Project NAVI_** aims to provide basic assistance to IT technicians working a support role in a Windows enterprise domain environment. This simple batch file, while helpful, won't do any thinking for you. It simply performs the needed tasks quickly, within a few keystrokes once you decide what troubleshooting steps are necessary.
 <br><br>
