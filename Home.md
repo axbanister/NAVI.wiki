@@ -6,6 +6,6 @@ Named after Link's faithful companion, Navi, from The Legend of Zelda, **_Projec
 ## Usage
 There are two ways to use NAVI.
 <ol>
-<li>Run NAVI on your local machine and use it to query remote machines for various information you may need to gather.</li>
-<li>Transfer NAVI to remote machine and run it "locally" (from user's perspective) to perform various pre-scripted tasks</li>
+<li>Run NAVI on your local machine and use it to query remote machines for various information you may need to gather. You can also "install" NAVI onto a remote computer, from a local instance of NAVI on your computer.</li>
+<li>Transfer NAVI to remote machine and run it "locally" (from client's perspective) to perform various pre-scripted tasks.</li>
 </ol>
